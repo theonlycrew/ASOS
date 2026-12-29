@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d1b3a">
+<title>Parallel Hearts</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<main id="title" class="screen on">
+  <img src="cover.jpg" alt="Parallel Hearts by 2428">
+  <div class="bar"><button id="start" class="btn">Start game</button><button id="cont" class="btn ghost" hidden>Continue</button></div>
+</main>
+<main id="select" class="screen">
+  <h1>Whose heart will you follow?</h1>
+  <p>One story, told from two perspectives. The same days, different thoughts.</p>
+  <div class="cards">
+    <button data-who="ayushman"><img src="look.jpg" alt="Ayushman" style="object-position:35% top"><b>Ayushman</b><span>He noticed her. Will he say anything?</span></button>
+    <button data-who="sanchita"><img src="enter.jpg" alt="Sanchita" style="object-position:55% top"><b>Sanchita</b><span>A new classroom. Who can she trust?</span></button>
+  </div>
+  <p class="warn">Your choices will have consequences.</p>
+  <details><summary>Voice settings</summary><label>Male voice<select id="vm"><option value="">Automatic</option></select></label><label>Female voice<select id="vf"><option value="">Automatic</option></select></label><a href="record.html">Record real voices</a></details>
+  <button class="link home">Back</button>
+</main>
+<main id="play" class="screen">
+  <header><button class="link home">Menu</button><span id="place"></span><span><button class="link" id="music">Music on</button><button class="link" id="voice">Voice on</button></span></header>
+  <div id="stage"><img id="scene" src="class.jpg" alt=""><img id="face" alt="" hidden></div>
+  <div id="choices"></div>
+  <div id="box" role="button" tabindex="0" aria-live="polite"><b id="name"></b><p id="text"></p><small id="hint">Tap to continue</small></div>
+</main>
+<script src="story.js?v=5"></script>
+<script src="audio.js?v=5"></script>
+<script src="game.js?v=5"></script>
+</body>
+</html>
